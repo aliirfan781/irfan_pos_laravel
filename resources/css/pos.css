@@ -1,0 +1,20 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+#sidebar a {
+    transition: all 0.2s ease;
+}
+
+#sidebar a:hover {
+    transform: translateX(5px);
+}
+
+@media print {
+    nav,
+    #sidebar,
+    .btn,
+    .no-print {
+        display: none !important;
+    }
+}
+
